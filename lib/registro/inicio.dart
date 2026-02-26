@@ -1,42 +1,5 @@
 import 'package:flutter/material.dart';
-
-// --- WIDGETS REUTILIZABLES ---
-
-PreferredSizeWidget sharedAppBar(BuildContext context) {
-  return AppBar(
-    backgroundColor: const Color.fromARGB(255, 131, 255, 239),
-    elevation: 1,
-    automaticallyImplyLeading: false,
-    title: Center(
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 1000),
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            Row(
-              children: [
-                Image.network(
-                  'https://raw.githubusercontent.com/MartinezVictor08/ima/refs/heads/main/di-removebg-preview.png',
-                  width: 35,
-                  height: 35,
-                ),
-                const SizedBox(width: 10),
-                const Text(
-                  'Smile- Victor Martinez 6J',
-                  style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold, fontSize: 16),
-                ),
-              ],
-            ),
-            IconButton(
-              icon: const Icon(Icons.person_outline, color: Colors.black),
-              onPressed: () => Navigator.pushNamed(context, '/login'),
-            ),
-          ],
-        ),
-      ),
-    ),
-  );
-}
+import '../widgets/custom_navigation.dart';
 
 Widget sharedSecondaryNav() {
   return Container(

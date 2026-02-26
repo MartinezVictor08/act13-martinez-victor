@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../main.dart'; // Importante para usar sharedAppBar y sharedSecondaryNav
+import '../widgets/custom_navigation.dart';
 
 class IniciarSesion extends StatelessWidget {
   const IniciarSesion({super.key});

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../main.dart';
+import '../widgets/custom_navigation.dart';
 
 class RegistroScreen extends StatelessWidget {
   const RegistroScreen({super.key});
